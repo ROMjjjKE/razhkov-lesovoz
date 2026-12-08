@@ -171,11 +171,12 @@ body.is-locked{overflow:hidden}
 @media(max-width:520px){.logo__img{height:28px}.logo__img--ft{height:30px}.logo b{font-size:18px}}
 
 /* парк машин */
-.fleet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.fleet figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid}
-.fleet__big{grid-column:1/-1}
-.fleet img{width:100%;height:100%;object-fit:cover;display:block}
-.fleet__big img{aspect-ratio:3/2}
-.fleet figure:not(.fleet__big) img{aspect-ratio:3/4}
-.fleet figcaption{padding:12px 16px;font-size:14px;color:var(--ink2);border-top:1px solid var(--line)}
-@media(max-width:620px){.fleet{grid-template-columns:1fr;gap:12px}.fleet__big img{aspect-ratio:4/3}}
+.fleet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fleet__c{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.fleet__c img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.fleet__c div{padding:14px 18px 18px;display:grid;gap:5px}
+.fleet__c b{font-size:16px;line-height:1.25;letter-spacing:-.01em}
+.fleet__c span{font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.fleet__note{margin:16px 0 0;font-size:14px;color:var(--ink2);max-width:62ch}
+@media(max-width:900px){.fleet{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:560px){.fleet{grid-template-columns:1fr;gap:12px}.fleet__c img{aspect-ratio:3/2}}
