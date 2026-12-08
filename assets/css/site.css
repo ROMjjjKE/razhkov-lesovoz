@@ -169,3 +169,13 @@ body.is-locked{overflow:hidden}
 .logo__img--ft{height:36px}
 .logo b{font-size:20px}
 @media(max-width:520px){.logo__img{height:28px}.logo__img--ft{height:30px}.logo b{font-size:18px}}
+
+/* парк машин */
+.fleet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fleet figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid}
+.fleet__big{grid-column:1/-1}
+.fleet img{width:100%;height:100%;object-fit:cover;display:block}
+.fleet__big img{aspect-ratio:3/2}
+.fleet figure:not(.fleet__big) img{aspect-ratio:3/4}
+.fleet figcaption{padding:12px 16px;font-size:14px;color:var(--ink2);border-top:1px solid var(--line)}
+@media(max-width:620px){.fleet{grid-template-columns:1fr;gap:12px}.fleet__big img{aspect-ratio:4/3}}
