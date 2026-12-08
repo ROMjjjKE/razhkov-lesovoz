@@ -163,3 +163,9 @@ body.is-locked{overflow:hidden}
 #pick-verdict[data-bad="1"]{color:#C2410C}
 #pick-verdict[data-bad="0"]{color:#16548C;font-weight:600}
 #pick-table small{display:block;font-size:13px;line-height:1.4;margin-top:2px;max-width:34ch}
+
+/* логотип АМРажкоф */
+.logo__img{height:34px;width:auto;display:block;flex:none}
+.logo__img--ft{height:36px}
+.logo b{font-size:20px}
+@media(max-width:520px){.logo__img{height:28px}.logo__img--ft{height:30px}.logo b{font-size:18px}}
