@@ -187,6 +187,28 @@ body.is-locked{overflow:hidden}
 .fleet__note{margin:16px 0 0;font-size:14px;color:var(--ink2);max-width:62ch}
 @media(max-width:900px){.fleet{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:560px){.fleet{grid-template-columns:1fr;gap:12px}.fleet__c img{aspect-ratio:3/2}}
+
+/* таблица и калькулятор доски */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:18px;background:#fff;box-shadow:0 14px 34px rgba(27,33,26,.07)}
+.tbl{width:100%;border-collapse:collapse;font-size:15.5px;min-width:420px}
+.tbl th{font:500 12px/1.4 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);text-align:left;padding:16px 18px;border-bottom:2px solid var(--line);white-space:nowrap}
+.tbl td{padding:13px 18px;border-bottom:1px solid var(--line);color:var(--ink)}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-family:'IBM Plex Mono',monospace;color:var(--ink2)}
+.tbl td b{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:16px}
+.tbl tbody tr:hover{background:#FCF7EE}
+.tbl-note{margin:14px 0 0;font-size:14px;color:var(--ink2);max-width:62ch}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:start}
+.calc input[type="range"]{width:100%;accent-color:var(--sky);height:28px}
+.calc__out{background:#F8F4E9;border-radius:20px;padding:clamp(16px,2.4vw,24px);display:grid;gap:14px;align-content:start}
+.calc__big{display:grid;gap:6px}
+.calc__big b{font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,4vw,38px);line-height:1;color:var(--sky)}
+.calc__grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc__grid div{display:grid;gap:4px}
+.calc__grid b{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:500}
+.calc__note{font-size:13.5px;color:var(--ink2);margin:0}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+
 </style>
 </head><body>
 <div class="top"><div class="wrap top__in">
@@ -201,7 +223,7 @@ body.is-locked{overflow:hidden}
 <a class="btn btn--sm" href="kontakty.html">Заказать рейс</a>
 <button class="burger" type="button" data-burger aria-label="Меню" aria-expanded="false"><span></span></button>
 </div></div>
-<nav class="nav" aria-label="Страницы"><div class="wrap nav__in"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="vyvozka.html">Вывозка леса</a><a href="kran.html">Погрузка краном</a><a href="mashina.html" aria-current="page">Машина</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a></div></nav>
+<nav class="nav" aria-label="Страницы"><div class="wrap nav__in"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="vyvozka.html">Вывозка леса</a><a href="kran.html">Погрузка краном</a><a href="mashina.html" aria-current="page">Машина</a><a href="doska.html">Доска</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a></div></nav>
 </header>
 <main>
 <section class="sec"><div class="wrap"><div class="sec__h"><div><p class="mono">Машина</p><h1 style="margin-top:8px">Сортиментовозы с краном на борту</h1><p>В работе четыре сортиментовоза: МАЗ и МАЗМАН. Коники с высокими красными стойками держат штабель, кран-манипулятор за кабиной грузит и разгружает сам.</p></div></div><div class="wrap"><div class="split"><div>
@@ -227,8 +249,8 @@ body.is-locked{overflow:hidden}
 <div class="card"><h3>Маршрут</h3><p>Жлобин и область, дальше по Беларуси — считаем километраж.</p></div>
 <div class="card"><h3>Оплата</h3><p>Наличный и безналичный расчёт, документы для организаций.</p></div>
 </div></div></section><section class="sec"><div class="wrap"><div class="cta"><h2>Машина под ваш сортимент</h2><p>Скажите длину брёвен и объём. +375 (25) 754-61-69</p><a class="btn" href="tel:+375257546169">Позвонить +375 (25) 754-61-69</a></div></div></section></main>
-<footer class="ft"><div class="wrap"><div class="ft__in"><div><a class="logo" href="index.html" style="color:#fff"><img class="logo__img logo__img--ft" src="assets/img/logo-icon-white.png" alt="АМРажкоф" height="36"><span><b style="color:#fff">АМРажкоф</b><s style="color:#A79C8B">лесовоз · Жлобин</s></span></a><p class="mono" style="margin-top:14px">Жлобин · Гомельская обл.</p><p class="mono" style="margin-top:6px">Работаем по всей РБ</p></div><div><p class="mono">Связь</p><a href="tel:+375257546169" style="font-weight:700;font-size:19px">+375 (25) 754-61-69</a><a href="viber://chat?number=%2B375257546169">Viber</a><a href="tg://resolve?phone=375257546169">Telegram</a></div><div><p class="mono">Услуги</p><a href="vyvozka.html">Вывозка леса с делянки</a><a href="kran.html">Погрузка краном</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт и внутренний рынок</a></div><div><p class="mono">Страницы</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="mashina.html">Машина</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div><div class="ft__end"><span>ООО «АМРажкоф» · УНП уточняется</span><span>Цены и свободные объёмы — по телефону</span></div></div></footer>
+<footer class="ft"><div class="wrap"><div class="ft__in"><div><a class="logo" href="index.html" style="color:#fff"><img class="logo__img logo__img--ft" src="assets/img/logo-icon-white.png" alt="АМРажкоф" height="36"><span><b style="color:#fff">АМРажкоф</b><s style="color:#A79C8B">лесовоз · Жлобин</s></span></a><p class="mono" style="margin-top:14px">Жлобин · Гомельская обл.</p><p class="mono" style="margin-top:6px">Работаем по всей РБ</p></div><div><p class="mono">Связь</p><a href="tel:+375257546169" style="font-weight:700;font-size:19px">+375 (25) 754-61-69</a><a href="viber://chat?number=%2B375257546169">Viber</a><a href="tg://resolve?phone=375257546169">Telegram</a></div><div><p class="mono">Услуги</p><a href="vyvozka.html">Вывозка леса с делянки</a><a href="kran.html">Погрузка краном</a><a href="doska.html">Доска</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт и внутренний рынок</a></div><div><p class="mono">Страницы</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="mashina.html">Машина</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div><div class="ft__end"><span>ООО «АМРажкоф» · УНП уточняется</span><span>Цены и свободные объёмы — по телефону</span></div></div></footer>
 <div class="bar"><a class="b1" href="tel:+375257546169">Позвонить</a><a class="b2" href="viber://chat?number=%2B375257546169">Viber</a><a class="b2" href="tg://resolve?phone=375257546169">Telegram</a></div>
-<div class="drawer" data-drawer><div class="drawer__in"><p class="mono">Меню</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="vyvozka.html">Вывозка леса</a><a href="kran.html">Погрузка краном</a><a href="mashina.html" aria-current="page">Машина</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a><a class="btn" style="margin-top:14px" href="tel:+375257546169">Позвонить +375 (25) 754-61-69</a></div></div>
+<div class="drawer" data-drawer><div class="drawer__in"><p class="mono">Меню</p><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="vyvozka.html">Вывозка леса</a><a href="kran.html">Погрузка краном</a><a href="mashina.html" aria-current="page">Машина</a><a href="doska.html">Доска</a><a href="pilomaterialy.html">Пиломатериалы</a><a href="eksport.html">Экспорт</a><a href="geografiya.html">География</a><a href="ceny.html">Цены</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a><a class="btn" style="margin-top:14px" href="tel:+375257546169">Позвонить +375 (25) 754-61-69</a></div></div>
 <script src="assets/js/main.js" defer></script>
 </body></html>
